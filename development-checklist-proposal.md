@@ -1,6 +1,6 @@
 Remark: best practices are instruments to achieve project goals, e.g. correctness, usability, maintainability, extensiability. They are not an end in itself.
 
-Some checklist candidates (see [#67](https://github.com/surface-smoothers/lipmanresolve/issues/67)), in addition to 'best practice list' of my talk :
+Some checklist candidates:
 
 ***organization**
 
