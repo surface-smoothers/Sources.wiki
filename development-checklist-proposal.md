@@ -54,4 +54,3 @@ Reading hints
 * Fundamental Principles of Good System Design ( http://www.sie.arizona.edu/sysengr/publishedPapers/GoodDesignPrinciples.pdf )
 * "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
 * The Mythical Man-Month by Brooks
-* Autotools (John Calcote)
