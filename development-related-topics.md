@@ -1,6 +1,6 @@
 topic proposal
 
-* discuss development checklist (https://github.com/surface-smoothers/lipmanresolve/wiki/dev-checklist-proposal)
+* discuss development checklist (https://github.com/surface-smoothers/Sources/wiki/development-checklist-proposal)
 * development process (scrum)
 * design strategies (Ravioli code, Lasagna code)
 * how to keep an interface extensible (borrow ideas from ip protocol standards)
