@@ -5,7 +5,7 @@ Some checklist candidates:
 ***organization**
 
 * **team skills** ensure that your dev team covers all project-related  qualifications  (e.g. math, software engineering, ...)
-* improve focus on one task area: one semester teaching only, one semester programming only to enhance productivity.
+* improve focus on one task: (one semester teaching, one semester programming only) to enhance productivity.
 * assign the task of writing and extending tests to team newcomers
 * development model: suggest to use/adopt SCRUM
 * use a (public) task tracking system for your todo list (e.g. gitHub)
