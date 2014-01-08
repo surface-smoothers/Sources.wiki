@@ -1,0 +1,57 @@
+Remark: best practices are instruments to achieve project goals, e.g. correctness, usability, maintainability, extensiability. They are not an end in itself.
+
+Some checklist candidates (see [#67](https://github.com/surface-smoothers/lipmanresolve/issues/67)), in addition to 'best practice list' of my talk :
+
+***organization**
+
+* **team skills** ensure that your dev team covers all project-related  qualifications  (e.g. math, software engineering, ...)
+* improve focus on one task area: one semester teaching only, one semester programming only to enhance productivity.
+* assign the task of writing and extending tests to team newcomers
+* development model: suggest to use/adopt SCRUM
+* use a (public) task tracking system for your todo list (e.g. gitHub)
+* ** do not code if you are tired or distracted**
+* if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s)
+* in a development process it is important to identify the current progress and critical problems. Useful instruments here are communication (in meetings) and appropriate development tools: some issue tracker systems provide related functionality (which ones?)
+
+* **qualification check** before getting permission to contribute, everybody has to pass a basic software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked.
+* estimate costs. Compare with real costs to improve estimation skills. 
+* organize a seminar about development-related topics 
+
+***quality**
+* in the long run quality pays off in higher development speed. Quality cannot be added later on.
+* ** everybodys commits  needs a review** (all humans are prone to make errors)
+* **write not only integration/acceptance test, but regression tests for every single function** to avoid most of the time-costly debugging sessions later on . Suggest to use google test for C code testing.
+ suggestions for a minimal test: some default examples, some known examples, special cases, some random examples, cover all code branches, some resource-intensive examples. 
+* **conservative programming** check method parameters using e.g. 'ASSUME'
+* avoid writing tests by comparing string output. (computation strategy or output format may change and the test will became garbage)
+* do not use/accept source code which does not match quality standards ( readability, correctness, maintanability, simplicity)
+
+***design:**
+* strive for modular code
+* utilize design patterns ( e.g. strategy pattern )
+* avoid the 'not invented here'-syndrom: reuse existing software if possible instead of writing everything from scratch.
+* **throw errors in favor of warnings (mistakes should hurt)**
+* do not change default behavior of existing interfaces
+* to improve design, study previous solutions to similar problems 
+(the global 'options' flag disaster could probably be avoidable, since the Macsyma team dit hit the same issue before: http://www.cs.berkeley.edu/~fateman/papers/mac82b.pdf )
+
+
+
+***coding**
+* **dont repeat yourself** plenty of examples/ antipattern..
+* **audience** mostly you write code for a community. **Your code must be readable by others** (modular structure, selfdescriptive variable names, ...)
+* **do no harm** before  changing something ensure the affected procedures covered by tests. If not, write tests first.
+* **done criteria**  a public method does only exist if it is reasonable tested, reviewed and documented. Otherwise it does not exist by definition. (ideas by agile programming). Do not say you are done if you aren't.
+* do not use untrusted code. If there is a doubt about its correctness, test/review it first.
+* ** a bugfix needs a test** 
+* check out a new approach in a sandbox first instead on existing huge codebase (to save turnaround time)
+
+
+Reading hints
+* "clean code" by  Robert C. Martin
+* The Passionate Programmer" by Chad Fowler
+* Software Engineering Principles: A Survey and an Analysis (http://dl.acm.org/ft_gateway.cfm?id=1822335)
+* Fundamental Principles of Good System Design ( http://www.sie.arizona.edu/sysengr/publishedPapers/GoodDesignPrinciples.pdf )
+* "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
+* The Mythical Man-Month by Brooks
+* Autotools (John Calcote)
