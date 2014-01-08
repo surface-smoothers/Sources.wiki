@@ -23,8 +23,7 @@ topic proposal
 * famous failed projects
 * Sagemath basic tutorial
 * Singular basic tutorial
-
+-------------------------------
 * parallel programming: 
 * amdahls law
 * thread safety (race condition, mutex, semaphore)
-
