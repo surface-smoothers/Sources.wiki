@@ -52,5 +52,7 @@ Reading hints
 * The Passionate Programmer" by Chad Fowler
 * Software Engineering Principles: A Survey and an Analysis (http://dl.acm.org/ft_gateway.cfm?id=1822335)
 * Fundamental Principles of Good System Design ( http://www.sie.arizona.edu/sysengr/publishedPapers/GoodDesignPrinciples.pdf )
+* A Collection of Well-Known Software Failures
+ http://www.kratchanov.net/CE304/Software%20Failures%201.pdf
 * "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
 * The Mythical Man-Month by Brooks
