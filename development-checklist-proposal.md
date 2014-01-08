@@ -56,3 +56,4 @@ Reading hints
  http://www.kratchanov.net/CE304/Software%20Failures%201.pdf
 * "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
 * The Mythical Man-Month by Brooks
+* http://www.joelonsoftware.com/ 
