@@ -25,6 +25,6 @@ topic proposal
 * Singular basic tutorial
 
 ***
-* parallel programming: 
+ parallel programming: 
 * amdahls law
 * thread safety (race condition, mutex, semaphore)
