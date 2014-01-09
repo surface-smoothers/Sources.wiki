@@ -52,6 +52,7 @@ various checklist candidates:
 * **dont repeat yourself** plenty of examples/ antipattern..
 * **audience** mostly you write code for a community. **Your code must be readable by others** (modular structure, selfdescriptive variable names, ...)
 * **do no harm** before  changing something ensure the affected procedures covered by tests. If not, write tests first.
+*  eliminating bugs over writing new code (see http://www.joelonsoftware.com/articles/fog0000000043.html)
 * **done criteria**  a public method does only exist if it is reasonable tested, reviewed and documented. Otherwise it does not exist by definition. (ideas by agile programming). Do not say you are done if you aren't.
 * do not use untrusted code. If there is a doubt about its correctness, test/review it first.
 * ** a bugfix needs a test** 
