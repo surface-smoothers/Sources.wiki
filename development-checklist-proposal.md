@@ -1,6 +1,17 @@
+some reading hints
+* "clean code" by  Robert C. Martin
+* The Passionate Programmer" by Chad Fowler
+* Software Engineering Principles: A Survey and an Analysis (http://dl.acm.org/ft_gateway.cfm?id=1822335)
+* Fundamental Principles of Good System Design ( http://www.sie.arizona.edu/sysengr/publishedPapers/GoodDesignPrinciples.pdf )
+* A Collection of Well-Known Software Failures
+ http://www.kratchanov.net/CE304/Software%20Failures%201.pdf
+* "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
+* The Mythical Man-Month by Brooks
+* http://www.joelonsoftware.com/ 
+
 Remark: best practices are instruments to achieve project goals, e.g. correctness, usability, maintainability, extensiability. They are not an end in itself.
 
-Some checklist candidates:
+various checklist candidates:
 
 ***organization**
 
@@ -47,13 +58,3 @@ Some checklist candidates:
 * check out a new approach in a sandbox first instead on existing huge codebase (to save turnaround time)
 
 
-Reading hints
-* "clean code" by  Robert C. Martin
-* The Passionate Programmer" by Chad Fowler
-* Software Engineering Principles: A Survey and an Analysis (http://dl.acm.org/ft_gateway.cfm?id=1822335)
-* Fundamental Principles of Good System Design ( http://www.sie.arizona.edu/sysengr/publishedPapers/GoodDesignPrinciples.pdf )
-* A Collection of Well-Known Software Failures
- http://www.kratchanov.net/CE304/Software%20Failures%201.pdf
-* "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
-* The Mythical Man-Month by Brooks
-* http://www.joelonsoftware.com/ 
