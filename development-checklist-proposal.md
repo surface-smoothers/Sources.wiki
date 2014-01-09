@@ -40,7 +40,8 @@ various checklist candidates:
 ***design:**
 * strive for modular code
 * utilize design patterns ( e.g. strategy pattern )
-* avoid the 'not invented here'-syndrom: reuse existing software if possible instead of writing everything from scratch.
+* avoid the 'not invented here'-syndrom: reuse adequate existing software if possible instead of writing everything from scratch. Do not use/accept source code which does not match quality standards!
+
 * **throw errors in favor of warnings (mistakes should hurt)**
 * do not change default behavior of existing interfaces
 * to improve design, study previous solutions to similar problems 
