@@ -13,7 +13,7 @@ Some checklist candidates:
 * if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s)
 * in a development process it is important to identify the current progress and critical problems. Useful instruments here are communication (in meetings) and appropriate development tools: some issue tracker systems provide related functionality (which ones?)
 
-* **qualification check** before getting permission to contribute, everybody has to pass a basic software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked.
+* **qualification check** reviewers has to pass a basic software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked.
 * estimate costs. Compare with real costs to improve estimation skills. 
 * organize a seminar about development-related topics ( https://github.com/surface-smoothers/Sources/wiki/development-related-topics )
 
