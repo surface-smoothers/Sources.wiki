@@ -18,7 +18,7 @@ various checklist candidates:
 * **team skills** ensure that your dev team covers all project-related  qualifications  (e.g. math, software engineering, ...)
 * improve focus on one task: (one semester teaching, one semester programming only) to enhance productivity.
 * assign the task of writing and extending tests to team newcomers
-* development model: use/adopt SCRUM (one of its characteristics: visualize progress and detect problems)
+* development model: use/adopt SCRUM (one of its characteristics: visualize progress and detect problems at early stage)
 * use a (public) task tracking system for your todo list (e.g. gitHub)
 * ** do not code if you are tired or distracted**
 * if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s)
