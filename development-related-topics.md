@@ -2,8 +2,8 @@ topic proposal
 
 * discuss development checklist (https://github.com/surface-smoothers/Sources/wiki/development-checklist-
 proposal)
-* check software engineering skills of the participants to get an overview of the situation.
-Idea: grant fee discount for all partitipants which will do the test.
+
+
 * development process (scrum)
 * design strategies (Ravioli code, Lasagna code)
 * how to keep an interface extensible (borrow ideas from ip protocol standards)
@@ -26,6 +26,10 @@ Idea: grant fee discount for all partitipants which will do the test.
 * famous failed projects
 * Sagemath basic tutorial
 * Singular basic tutorial
+
+secondary goal:
+* check software engineering skills of the participants to get an overview of the situation.
+Idea: grant fee discount for all partitipants which will do the test.
 
 ***
  parallel programming: 
