@@ -24,7 +24,7 @@ various checklist candidates:
 * ( if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s) )
 * in a development process it is important to identify the current progress and critical problems. Useful instruments here are communication (in meetings) and appropriate development tools: some issue tracker systems provide related functionality (which ones?)
 
-* **qualification check** suggest reviewers to pass a software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked. Motivate by offering higher salary if qualification was confirmed. (No, a university degree (in computer science)  or its abscence does not tell much about qualification ). Eventually hire for leading positions experienced seniour developers from  industry. 
+* suggest reviewers to pass a software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked. Motivate by offering higher salary if qualification was confirmed. (No, a university degree (in computer science)  or its abscence does not tell much about qualification ). Eventually hire for leading positions experienced seniour developers from  industry. 
 * (estimate costs. Compare with real costs to improve estimation skills. )
 * organize a seminar about development-related topics ( https://github.com/surface-smoothers/Sources/wiki/development-related-topics )
 
