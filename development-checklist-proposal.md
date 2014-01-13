@@ -38,7 +38,7 @@ various checklist candidates:
 * do not use/accept source code which does not match quality standards ( readability, correctness, maintanability, simplicity)
 
 ***design:**
-* strive for modular code
+* **strive for modular code**
 * utilize design patterns ( e.g. strategy pattern )
 * avoid the 'not invented here'-syndrom: reuse adequate existing software if possible instead of writing everything from scratch. Do not use/accept source code which does not match quality standards!
 Adequate existing software means that the project should be mature and likely active.
