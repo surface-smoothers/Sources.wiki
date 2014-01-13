@@ -21,11 +21,11 @@ various checklist candidates:
 * assign the task of writing and extending tests to team newcomers
 * use a (public) task tracking system for your todo list (e.g. gitHub)
 * do not code if you are exceptionally tired or distracted, since you could make much more mistakes than usual. 
-* if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s)
+* ( if you are an experienced developer, spend some time for mentoring. If you are a newcomer, look for mentor(s) )
 * in a development process it is important to identify the current progress and critical problems. Useful instruments here are communication (in meetings) and appropriate development tools: some issue tracker systems provide related functionality (which ones?)
 
 * **qualification check** suggest reviewers to pass a software enigeering test, ( ask industry for a public available test?); for positions with more responsibilities appropriately additional qualifications should be checked. Motivate by offering higher salary if qualification was confirmed. Eventually hire for leading positions experienced seniour developers from  industry. 
-* estimate costs. Compare with real costs to improve estimation skills. 
+* (estimate costs. Compare with real costs to improve estimation skills. )
 * organize a seminar about development-related topics ( https://github.com/surface-smoothers/Sources/wiki/development-related-topics )
 
 ***quality**
@@ -41,6 +41,7 @@ various checklist candidates:
 * strive for modular code
 * utilize design patterns ( e.g. strategy pattern )
 * avoid the 'not invented here'-syndrom: reuse adequate existing software if possible instead of writing everything from scratch. Do not use/accept source code which does not match quality standards!
+Adequate existing software means that the project should be mature and likely active.
 
 * **throw errors in favor of warnings (mistakes should hurt)**
 * do not change default behavior of existing interfaces
