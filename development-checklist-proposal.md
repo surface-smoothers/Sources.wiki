@@ -12,6 +12,7 @@ some reading hints
 * http://www.joelonsoftware.com/articles/fog0000000043.html
 * http://www.clean-code-developer.com/The-Grades.ashx
 * http://kkovacs.eu/software-project-best-practices-checklist
+* http://www.iste.uni-stuttgart.de/se-old/links/links-se/checklisten.html
 
 Remark: best practices are instruments to achieve project goals, e.g. correctness, usability, maintainability, extensiability. They are not an end in itself.
 
