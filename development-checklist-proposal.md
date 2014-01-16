@@ -9,6 +9,8 @@ some reading hints
 * "Einführung in die Softwareentwicklung"  (Helmke Höppner Isernhageb )
 * The Mythical Man-Month by Brooks
 * http://www.joelonsoftware.com/ 
+* http://www.clean-code-developer.com/The-Grades.ashx
+* http://kkovacs.eu/software-project-best-practices-checklist
 
 Remark: best practices are instruments to achieve project goals, e.g. correctness, usability, maintainability, extensiability. They are not an end in itself.
 
