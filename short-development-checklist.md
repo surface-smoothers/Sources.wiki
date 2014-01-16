@@ -4,7 +4,7 @@
 * **keep implementations modular and interfaces flexible** . <BR>
 **Avoid duplicate code.** <BR>
 **Use the strategy pattern if appropriate**
-* conservative programming: **check assumptions on parameters** ( e.g. in Singular using ASSUME ) 
+* **conservative programming:** _check assumptions on parameters_ ( e.g. in Singular using ASSUME ) 
 * **ensure software quality** (e.g. correctness, readability, usability, maintainability, performance )<BR>
 _by writing tests and by establishing a review process_ for the contributed code. <BR>
 In a long-term adequate quality will result in higher productivity.
