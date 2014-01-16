@@ -3,7 +3,7 @@
 * **write readable code** (for others!), e.g. use self-descriptive variable names.
 * **keep implementations modular and interfaces flexible** . <BR>
 **Avoid duplicate code.** <BR>
-**Use the strategy pattern.**
+**Use the strategy pattern if appropriate**
 * conservative programming: **check assumptions on parameters** ( e.g. in Singular using ASSUME ) 
 * **ensure software quality** (e.g. correctness, readability, usability, maintainability, performance )<BR>
 _by writing tests and by establishing a review process_ for the contributed code. <BR>
