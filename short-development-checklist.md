@@ -1,6 +1,6 @@
 * **use or adopt scrum development model**. <BR>Some main goals are: detect problems early, track progress and agile programming.
 * **use a (public) task tracking system** for your todo list (e.g. gitHub)
-* **write readable code** (for others!), e.g. use self-descriptive variable names.
+* **write readable code** (for others!), e.g. _use self-descriptive variable names_.
 * **keep implementations modular and interfaces flexible** . <BR>
 **Avoid duplicate code.** <BR>
 **Use the strategy pattern if appropriate**
