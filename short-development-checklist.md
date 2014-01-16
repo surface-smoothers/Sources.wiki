@@ -17,7 +17,7 @@ random cases, <BR>
 known examples, <BR>
 comparison with other implementations, <BR>
 resource-intensive tests.
-* training: depending on qualification, **spend some time for mentoring or look for mentor(s)**
+* **training:** depending on qualification, spend some time for mentoring or look for mentor(s)
 
 
 
