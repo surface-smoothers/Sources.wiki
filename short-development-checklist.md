@@ -1,4 +1,4 @@
-long development checklist:
+
 
 * use or adopt scrum development model. Some main goals are: detect problems early, track progress and agile programming.
 * keep implementations modular and interfaces flexible . Avoid duplicate code. Use the strategy pattern.
@@ -6,3 +6,6 @@ long development checklist:
 * write tests for all routines. Test strategies: exceptional cases, random cases, known examples, comparison with other implementations, resource-intensive tests.
 * conservative programming: check assumptions on parameters ( e.g. in Singular using ASSUME ) 
 * write readable code (for others!), e.g. use self-descriptive variable names.
+
+long development checklist:
+https://github.com/surface-smoothers/Sources/wiki/development-checklist-proposal
