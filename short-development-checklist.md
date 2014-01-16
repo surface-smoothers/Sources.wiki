@@ -6,7 +6,7 @@
 **Use the strategy pattern.**
 * conservative programming: **check assumptions on parameters** ( e.g. in Singular using ASSUME ) 
 * **ensure software quality** (e.g. correctness, readability, usability, maintainability, performance )<BR>
-**by writing tests and by establishing a review process** for the contributed code. <BR>
+_by writing tests and by establishing a review process_ for the contributed code. <BR>
 In a long-term adequate quality will result in higher productivity.
 * **write regression tests for all routines** <BR>
 to reduce time spent in debugging later on <BR>
