@@ -4,7 +4,8 @@
 * **keep implementations modular and interfaces flexible** . Avoid duplicate code. Use the strategy pattern.
 * conservative programming: **check assumptions on parameters** ( e.g. in Singular using ASSUME ) 
 * **ensure software quality** (e.g. correctness, readability, usability, maintainability, performance )<BR>
-**by writing tests and by establishing a review process** for the contributed code. In a long-term adequate quality will result in higher productivity.
+**by writing tests and by establishing a review process** for the contributed code. <BR>
+In a long-term adequate quality will result in higher productivity.
 * **write regression tests for all routines** to reduce time spent in debugging later on and to ease code change (early detection of breaking code by modifications)
 * Test strategies: exceptional cases, random cases, known examples, comparison with other implementations, resource-intensive tests.
 * training: depending on qualification, **spend some time for mentoring or look for mentor(s)**
