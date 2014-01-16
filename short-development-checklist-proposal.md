@@ -1,3 +1,5 @@
+a check list will never replace competence or experience
+
 * **use or adopt scrum development model**. <BR>Some main goals are: detect problems early, track progress and agile programming.
 * **use a (public) task tracking system** for your todo list (e.g. gitHub)
 * **write readable code** (for others!), e.g. use _self-descriptive variable names_.
