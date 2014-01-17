@@ -10,6 +10,7 @@ some reading hints
 * The Mythical Man-Month by Brooks
 * http://www.joelonsoftware.com/ 
 * http://www.joelonsoftware.com/articles/fog0000000043.html
+http://www.joelonsoftware.com/articles/fog0000000067.html
 * http://www.clean-code-developer.com/The-Grades.ashx
 * http://kkovacs.eu/software-project-best-practices-checklist
 * http://www.iste.uni-stuttgart.de/se-old/links/links-se/checklisten.html
