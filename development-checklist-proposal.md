@@ -49,7 +49,8 @@ various checklist candidates:
 Adequate existing software means that the project should be mature and likely active.
 
 * **throw errors in favor of warnings (mistakes should hurt)**
-* do not change default behavior of existing interfaces
+* do not change default behavior of existing interfaces, since changes may trigger a bug
+( e.g. see the issue with genus() )
 * to improve design, study previous solutions to similar problems 
 (the global 'options' flag disaster could probably be avoidable, since the Macsyma team dit hit the same issue before: http://www.cs.berkeley.edu/~fateman/papers/mac82b.pdf )
 
@@ -65,4 +66,4 @@ Adequate existing software means that the project should be mature and likely ac
 * ** a bugfix needs a test** 
 * check out a new approach in a sandbox first instead on existing huge codebase (to save turnaround time)
 
-
+ 
