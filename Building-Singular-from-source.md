@@ -42,4 +42,5 @@ libcdd-dev
 libntl-dev
 libflint-dev  
 surf  (optional)
+gtk+-devel (for surf)
 ```
