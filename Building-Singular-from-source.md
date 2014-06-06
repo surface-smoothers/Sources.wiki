@@ -23,3 +23,21 @@
 1. run `./configure` from the root directory
 1. `make install` (or `make -jN install`, where N as above), and _yes_ it should really be `install`!
 1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
+
+# requirements:
+cddlib-devel (optional)
+sharutils (for uuencode and uudecode)
+python-devel
+build-essential
+autoconf
+autogen
+libtool
+libreadline6-dev
+libglpk-dev
+
+libgmp-dev
+libmpfr-dev
+libcdd-dev
+libntl-dev
+libflint-dev  
+surf  (optional)
