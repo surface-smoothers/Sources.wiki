@@ -25,19 +25,19 @@
 1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
 
 # requirements:
-cddlib-devel (optional)
-sharutils (for uuencode and uudecode)
-python-devel
-build-essential
-autoconf
-autogen
-libtool
-libreadline6-dev
-libglpk-dev
+1.cddlib-devel (optional)
+1.sharutils (for uuencode and uudecode)
+1.python-devel
+1.build-essential
+1.autoconf
+1.autogen
+1.libtool
+1.libreadline6-dev
+1.libglpk-dev
 
-libgmp-dev
-libmpfr-dev
-libcdd-dev
-libntl-dev
-libflint-dev  
-surf  (optional)
+1.libgmp-dev
+1.libmpfr-dev
+1.libcdd-dev
+1.libntl-dev
+1.libflint-dev  
+1.surf  (optional)
