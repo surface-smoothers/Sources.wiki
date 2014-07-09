@@ -65,5 +65,6 @@ Adequate existing software means that the project should be mature and likely ac
 * do not use untrusted code. If there is a doubt about its correctness, test/review it first.
 * ** a bugfix needs a test** 
 * check out a new approach in a sandbox first instead on existing huge codebase (to save turnaround time)
+* avoid Singular references
 
  
